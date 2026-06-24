@@ -1,0 +1,4 @@
+ollama:
+  client:
+    model: "gemma4:e4b"
+    temperature: 0.2
